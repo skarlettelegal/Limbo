@@ -21,7 +21,7 @@ Memorial interactivo situado en el Estadio Nacional, que invita a los visitantes
 ### Entregables
 
 - [Video de funcionamiento](https://youtu.be/1ol-sXD4Ars)
-- [Ficha tabloide](./fichas/ficha-tabloide.pdf)
+- [Ficha tabloide](./fichas/LaminaExamen.pdf)
 - [Código del proyecto](./codigo/)
 
 
