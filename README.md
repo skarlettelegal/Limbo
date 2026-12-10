@@ -56,7 +56,7 @@ Además, tuvimos la oportunidad de asistir a la Noche de Museos en el Estadio Na
 
 A partir de esta investigación, identificamos características espaciales y sensaciones como el encierro, la tensión, la espera y la vigilancia, que nos permitieron comprender la importancia de generar una experiencia interactiva que conecte a los visitantes con la memoria histórica del recinto y contribuya a mantener vivos los relatos de quienes vivieron estos acontecimientos.
 
-![trabajo de campo](./INV1.PNG)
+![trabajo de campo](./INV1.png)
 
 ### Problema u oportunidad
 El Estadio Nacional es un espacio que reúne dos realidades: su uso actual como recinto deportivo y cultural, y su pasado como centro de detención y represión durante la dictadura militar de 1973. Esta dualidad representa una oportunidad para acercar la memoria histórica a las personas que transitan por el lugar, ya que muchas veces su historia puede pasar desapercibida frente a las actividades cotidianas. Frente a esto, proponemos utilizar la tecnología interactiva y el reconocimiento corporal para generar un vínculo entre los visitantes y las experiencias de quienes vivieron este periodo, transformando un espacio de tránsito en un lugar de encuentro, memoria y reflexión.
