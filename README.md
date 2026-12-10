@@ -19,7 +19,7 @@ Memorial interactivo situado en el Estadio Nacional, que invita a los visitantes
 | Sebastian Mejías | S55B | Investigación |
 
 ### Entregables !!
-- [Video](https://youtube.com/)  
+- [Video](https://youtu.be/1ol-sXD4Ars)  
 - [Ficha tabloide](./entregables/ficha-tabloide.pdf)  
 - [Código](./entregables/codigo/)
 
