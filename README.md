@@ -18,10 +18,12 @@ Memorial interactivo situado en el Estadio Nacional, que invita a los visitantes
 | Bruno Jara | 1bbruno | diseño gráfico |
 | Sebastian Mejías | S55B | Investigación |
 
-### Entregables !!
-- [Video](https://youtu.be/1ol-sXD4Ars)  
-- [Ficha tabloide](./entregables/ficha-tabloide.pdf)  
-- [Código](./entregables/codigo/)
+### Entregables
+
+- [Video de funcionamiento](https://youtu.be/1ol-sXD4Ars)
+- [Ficha tabloide](./fichas/ficha-tabloide.pdf)
+- [Código del proyecto](./codigo/)
+
 
 ## Concepto
 **Memoria y contraste**
