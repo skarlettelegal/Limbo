@@ -91,11 +91,15 @@ Componentes necesarios para el proyecto
 | Proyector láser |Epson Powerlite E24 3lcd Xga | 1 | $0 | $0 | [MercadoLibre ](https://www.mercadolibre.cl/proyector-epson-powerlite-e24-3lcd-xga-3600-lumen-hdmi-vga/p/MLC61382351?pdp_filters=item_id%3AMLC1784447015&from=gshop&matt_tool=36037583&matt_word=&matt_source=google&matt_campaign_id=22116391869&matt_ad_group_id=172632292239&matt_match_type=&matt_network=g&matt_device=c&matt_creative=729648297728&matt_keyword=&matt_ad_position=&matt_ad_type=pla&matt_merchant_id=735085901&matt_product_id=MLC61382351-product&matt_product_partition_id=2496398058360&matt_target_id=pla-2496398058360&cq_src=google_ads&cq_cmp=22116391869&cq_net=g&cq_plt=gp&cq_med=pla&gad_source=1&gad_campaignid=22116391869&gbraid=0AAAAADxxu6pKdP6WAagy_j4ecjmnqBwYD&gclid=CjwKCAiAt6_YBhA7EiwAeGntHAS8yJUCyN6MKXWqpuNNc3xIS_9qxJCjHD_GWvu4wxfE1iSK6t1vzhoCldUQAvD_BwE) |
 | Cámara web | Linkon Full HD 1080p USB | 1 | $16.990 | $16.990 | [Falabella](https://www.falabella.com/falabella-cl/product/116003320/Webcam-Camara-Web-FullHD-1080p-USB-Microfono/116003321) |
 | Cable HDMI | 1.5 metros | 1 | $5.990 | $5.990 | [CasaRoyal](https://www.casaroyal.cl/ugreen-cable-hdmi-2-0-4k-60hz-m-m-2m-blindado-negro--hd119/p?idsku=111314&srsltid=AYCX9vJm2dZj-LYyEDFNzoFUQGiiqNuXVfYTm1dScS2_BL-qKlqwlrEPTus)|
-| Papel para pictogramas | Pliego hilado 110 × 77 cm, 106 g | 3 | $300 | $900 | [Arquipunto](https://arquipunto.cl/shop/plbb11077106-pliego-papel-hilado-6-110x77cm-106-gr-667) |
+| Papel para pictogramas | Opalina Lisa en pliego 200gr (110x 77 cm) | 3 | $1490 | $4470 | [Arquipunto](https://arquipunto.cl/shop/papeleria-papeles-bond-hilado-2264/opli11077100bla-opalina-lisa-en-pliego-200gr-110x-77-cm-743) |
 | Tinta china | Artel negra, 20 ml | 1 | $4.990 | $4.990 | [Artel](https://www.artel.cl/products/blister-tinta-china-negra-20ml-artel) |
-| Madera | Listón de pino seco cepillado 2×2, 3,2 m | 1 | $2.651 | $2.651 | [Sodimac](https://www.sodimac.cl/sodimac-cl/b/liston-2x2) |
+| Spray Negro | Pintura Spray Negro Mate 400ml | 1 | $2290 | $2290 | [Marsella](https://www.ferreteriamarsella.cl/pintura-spray-uso-general-negro-mate-400-ml-rex-60015-rex60015---rex60015/p?idsku=3641&gad_source=1&gad_campaignid=21879740546&gbraid=0AAAAA9y7UOSwMOV8Y6ykXaxCup-fDfg3E&gclid=CjwKCAiAleTYBhA6EiwA9YSDKUr1RJ0Sc6s168yLABtgOQf54UVv6EyHazBymWQ1mRVRSH6EBcpXEBoCOioQAvD_BwE) |
+| Madera Láminas | Listón de pino seco cepillado 2×2, 3,2 m | 1 | $2.651 | $2.651 | [Sodimac](https://www.sodimac.cl/sodimac-cl/b/liston-2x2) |
+| Madera Estructura | Pino Seco Cepillado 2x3 3,2 mm | 2 | $3.990 | $7.980 | [Sodimac](https://www.sodimac.cl/sodimac-cl/articulo/110326673/Pino-Certificado-Seco-Cepillado-2x3-3,2-m/110326676?kid=kid=dis_goomkt_401927&gad_source=1&gad_campaignid=24343166842&gbraid=0AAAAADwvWM_QUIDjY72mWlHihuZvj_5kj&gclid=CjwKCAiAleTYBhA6EiwA9YSDKWBain8xLcwLqkLH-qcv5S_RJDbkDIYROrbG8ETsOjgNSD8E3zMzjhoCWnkQAvD_BwE)|
 | Hilo de pescar | Monofilamento poseidon 100 metros| 1 | $1990 | $1990 | [DAGOWAY](https://dagoway.cl/collections/poseydon/products/hilo-de-pescar-100-metros-0-30-mm) |
-| **Total estimado** | | | | **$701.511** | |
+| Trípode | Trípode Irm 2.10 Mts | 1 | $9990 | $9990 | [Falabella](https://www.falabella.com/falabella-cl/product/151183108/tripode-irm-2-10-mts-para-aro-de-luz-camaras-telefonos-etc/151183110?kid=shopp459fc&gclsrc=aw.ds&gad_source=1&gad_campaignid=23978710034&gbraid=0AAAAADnr5niiSpFvF8DDbFeBosIfpddoO&gclid=CjwKCAiAleTYBhA6EiwA9YSDKf-ciXCK9JTSIX7ouljnGLssGvDKre9QonWSYtsgQ0QHU0p6l-k4zRoCQNQQAvD_BwE) |
+| **Total estimado** | | | | **$$727.331** | |
+| **Total SIN computador** | | | | **$57.341** | |
 
 ## Software
  
@@ -232,7 +236,25 @@ Cuida el lenguaje: "rasgos parecidos" funciona mejor que "eres igual a…", para
 Los tres registros de victims.json son marcadores de posición que debes reemplazar por los reales. Los pasos de instalación y uso están en el README.md.
 
 ¿Quieres que el siguiente paso sea mostrar las 3 coincidencias más cercanas, o armar la pantalla de inicio con información sobre el memorial?
-- [archivo](./entregables/codigo/): qué líneas o funciones entregó la IA y qué les modificamos.
+
+
+### Uso de inteligencia artificial en el código
+
+- [archivo](./codigo/)
+  
+- [pose_app_limbo.py](./codigo/pose_app_limbo.py): La IA ayudó a desarrollar el sistema de detección corporal en tiempo real, la comparación de poses y las transiciones entre pantallas. Se realizaron ajustes en la composición visual, los colores, las opacidades, los tiempos de lectura, el resaltado rojo de las personas y la repetición de fotografías.
+
+- [pose_common.py](./codigo/pose_common.py): La IA desarrolló las funciones de detección corporal mediante MediaPipe, normalización de coordenadas y cálculo de similitud entre poses.
+
+- [pose_editor.py](./codigo/pose_editor.py): La IA desarrolló una herramienta para editar manualmente los esqueletos detectados. Como equipo, corregimos la posición de las articulaciones, eliminamos esqueletos incorrectos y seleccionamos las personas relevantes de cada fotografía histórica.
+
+- [pose_enroll.py](./codigo/pose_enroll.py): La IA desarrolló el sistema de registro de poses de las fotografías históricas. Se ajustó para permitir el registro de varias personas por fotografía.
+
+- [poses.json](./codigo/poses.json): Se incorporaron los títulos y relatos históricos asociados a las fotografías seleccionadas para el proyecto.
+
+- [poses_manual.json](./codigo/poses_manual.json): Contiene las correcciones manuales realizadas por el equipo sobre los esqueletos de las fotografías históricas.
+
+La inteligencia artificial se utilizó como herramienta de apoyo técnico para la programación en Python y resolución de errores respecto a este lenguaje. Las decisiones conceptuales, gráficas, narrativas y de interacción fueron definidas por el equipo a través de un proceso de experimentación, evaluación y ajustes del prototipo.
 
 
 ## Referentes y bibliografía
@@ -262,7 +284,7 @@ Han, B.-C. (2020). *La desaparición de los rituales: Una topología del present
 
 Tomamos de este referente la reflexión sobre la importancia de los rituales y la memoria colectiva como elementos que construyen identidad y mantienen unidos a los grupos sociales. Lo relacionamos con nuestro proyecto porque buscamos generar una experiencia interactiva que permita recordar y visibilizar a las víctimas de la dictadura chilena. Nos diferenciamos al llevar esta reflexión al espacio público mediante el uso de tecnología, detección facial y contenido audiovisual, transformando el recuerdo en una experiencia participativa.
 
-![referente](./imagenes/referente.png)
+![referente](./imagenes/REFERENTE.png)
 
 ### Bibliografía
 
