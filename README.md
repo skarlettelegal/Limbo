@@ -1,7 +1,6 @@
 # Limbo
-Es un proyecto de memorial interactivo en torno a la memoria del golpe de Estado de 1973 en Chile. Situado en el Estadio nacional-
+Memorial interactivo situado en el Estadio Nacional, que invita a los visitantes a explorar la memoria del golpe de Estado de 1973 en Chile mediante sus propios gestos corporales, conectándolos con fotografías históricas y relatos
 
-Una línea que sintetiza qué es el proyecto y para quién: artefacto o interfaz \+ usuario \+ situación de uso. Máximo dos líneas.
 ![proyecto](imagenes/LIMBO1.png)
 
 ## Acerca del proyecto
