@@ -1,4 +1,4 @@
-# Limbo
+# LIMBO
 Memorial interactivo situado en el Estadio Nacional, que invita a los visitantes a explorar la memoria del golpe de Estado de 1973 en Chile mediante sus propios gestos corporales, conectándolos con fotografías históricas y relatos
 
 ![proyecto](imagenes/LIMBO1.png)
